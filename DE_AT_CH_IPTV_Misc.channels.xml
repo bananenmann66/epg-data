@@ -456,9 +456,6 @@
   <channel id="SUPER.tvs">1:0:1:2F08:441:1:C00000:0:0:0:</channel>
   <channel id="KIKA.tvs">1:0:19:2B98:F004:F101:FFFF0000:0:0:0:</channel>
   <channel id="KIKA.tvs">1:0:19:2B98:3F2:1:C00000:0:0:0:</channel>
-  <channel id="DISNE.tvs">1:0:1:701:5:85:C00000:0:0:0:</channel>
-  <channel id="DISNE.tvs">1:0:1:203:C002:F101:FFFF0000:0:0:0:</channel>
-  <channel id="DISNE.tvs">1:0:1:746B:3F0:1:C00000:0:0:0:</channel>
   <channel id="TOGGO.tvs">1:0:1:108:C001:F101:FFFF0000:0:0:0:</channel>
   <channel id="TOGGO.tvs">1:0:1:2EFE:441:1:C00000:0:0:0:</channel>
   <channel id="NICKJ.tvs">1:0:1:267:206C:9C:FFFF0000:0:0:0:</channel>
