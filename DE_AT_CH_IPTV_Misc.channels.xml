@@ -700,9 +700,6 @@
   <channel id="DE35000030P">1:0:1F:2BCD:40C:1:C00000:0:0:0:</channel>
   <channel id="DE400010IF">1:0:19:601:C006:F101:FFFF0000:0:0:0:</channel>
   <channel id="DE400010IF">1:0:19:1332:3EF:1:C00000:0:0:0:</channel>
-  <channel id="DEBD2600005U6">1:0:16:A8:B:85:C00000:0:0:0:</channel>
-  <channel id="DEBD2600005U6">1:0:16:A8:B:85:21:0:0:0:</channel>
-  <channel id="DEBD2600005U6">1:0:16:A8:B:85:FFFF0000:0:0:0:</channel>
   <channel id="DEAK0500439A">1:0:1:6E43:431:1:C00000:0:0:0:</channel>
   <channel id="DEAJ0500422A">1:0:1:6E2D:431:1:C00000:0:0:0:</channel>
   <channel id="DE2200004KN">1:0:1:208:C002:F101:FFFF0000:0:0:0:</channel>
