@@ -211,9 +211,9 @@
   <channel id="eSports1.de">1:0:19:802:1BBC:9C:FFFF0000:0:0:0:</channel>
   <channel id="DMAX.ch">1:0:1:402:C004:F101:FFFF0000:0:0:0:</channel>
   <channel id="DMAX.ch">1:0:1:3F:21:85:C00000:0:0:0:</channel>
-  <channel id="CrimeInvestigation.de">1:0:16:192:2:85:C00000:0:0:0:</channel>
-  <channel id="CrimeInvestigation.de">1:0:16:192:2:85:21:0:0:0:</channel>
-  <channel id="CrimeInvestigation.de">1:0:16:192:2:85:FFFF0000:0:0:0:</channel>
+  <channel id="Crime+Investigation.de">1:0:16:192:2:85:C00000:0:0:0:</channel>
+  <channel id="Crime+Investigation.de">1:0:16:192:2:85:21:0:0:0:</channel>
+  <channel id="Crime+Investigation.de">1:0:16:192:2:85:FFFF0000:0:0:0:</channel>
   <channel id="AXNWhite.de">1:0:19:FAA:1BBC:9C:FFFF0000:0:0:0:</channel>
   <channel id="AXNWhite.de">1:0:19:7EC:B:85:C00000:0:0:0:</channel>
   <channel id="AXNWhite.de">1:0:19:7EC:B:85:FFFF0000:0:0:0:</channel>
@@ -290,7 +290,7 @@
   <channel id="SkySport1.de">1:0:19:10C:6:85:21:0:0:0:</channel>
   <channel id="SkySport1.de">1:0:19:10C:6:85:FFFF0000:0:0:0:</channel>
   <channel id="ClipMyHorseTV.de">1:0:19:10D1:418:1:C00000:0:0:0:</channel>
-  <channel id="CANAL+Golf.at">1:0:19:1020:451:35:C00000:0:0:0:</channel>
+  <channel id="C+Golf.at">1:0:19:1020:451:35:C00000:0:0:0:</channel>
   <channel id="krone.tv.at">1:0:16:3401:3ED:1:C00000:0:0:0:</channel>
   <channel id="Pro7.at">1:0:1:302:C003:F101:FFFF0000:0:0:0:</channel>
   <channel id="Pro7.at">1:0:1:445D:453:1:C00000:0:0:0:</channel>
