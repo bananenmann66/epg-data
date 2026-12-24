@@ -517,8 +517,6 @@
   <channel id="HGTV.tvs">1:0:1:26:F:85:C00000:0:0:0:</channel>
   <channel id="PHOEN.tvs">1:0:19:285B:401:1:C00000:0:0:0:</channel>
   <channel id="PHOEN.tvs">1:0:19:285B:F003:F101:FFFF0000:0:0:0:</channel>
-  <channel id="TAG24.tvs">1:0:19:2887:F001:F101:FFFF0000:0:0:0:</channel>
-  <channel id="TAG24.tvs">1:0:19:2887:40F:1:C00000:0:0:0:</channel>
   <channel id="NTV.tvs">1:0:1:106:C001:F101:FFFF0000:0:0:0:</channel>
   <channel id="NTV.tvs">1:0:1:2F3A:441:1:C00000:0:0:0:</channel>
   <channel id="WELT.tvs">1:0:1:304:C003:F101:FFFF0000:0:0:0:</channel>
