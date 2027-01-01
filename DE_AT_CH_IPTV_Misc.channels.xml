@@ -454,8 +454,6 @@
   <channel id="ARTE.tvs">1:0:19:2081:432:1:C00000:0:0:0:</channel>
   <channel id="2NEO.tvs">1:0:19:2B7A:F004:F101:FFFF0000:0:0:0:</channel>
   <channel id="2NEO.tvs">1:0:19:2B7A:3F3:1:C00000:0:0:0:</channel>
-  <channel id="FES.tvs">1:0:19:2888:F001:F101:FFFF0000:0:0:0:</channel>
-  <channel id="FES.tvs">1:0:19:2888:40F:1:C00000:0:0:0:</channel>
   <channel id="TELE5.tvs">1:0:1:401:C004:F101:FFFF0000:0:0:0:</channel>
   <channel id="TELE5.tvs">1:0:1:33:21:85:C00000:0:0:0:</channel>
   <channel id="RTL-N.tvs">1:0:1:2F1D:441:1:C00000:0:0:0:</channel>
@@ -491,8 +489,6 @@
   <channel id="EURO2.tvs">1:0:1:76A5:41E:1:C00000:0:0:0:</channel>
   <channel id="EURO2.tvs">1:0:19:24BE:43C:1:C00000:0:0:0:</channel>
   <channel id="ES1.tvs">1:0:19:10CE:418:1:C00000:0:0:0:</channel>
-  <channel id="ALPHA.tvs">1:0:19:2889:F001:F101:FFFF0000:0:0:0:</channel>
-  <channel id="ALPHA.tvs">1:0:19:2889:40F:1:C00000:0:0:0:</channel>
   <channel id="ZINFO.tvs">1:0:19:2BA2:F004:F101:FFFF0000:0:0:0:</channel>
   <channel id="ZINFO.tvs">1:0:19:2BA2:3F2:1:C00000:0:0:0:</channel>
   <channel id="DMAX.tvs">1:0:1:402:C004:F101:FFFF0000:0:0:0:</channel>
