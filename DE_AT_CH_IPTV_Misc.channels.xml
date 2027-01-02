@@ -452,8 +452,6 @@
   <channel id="ARTE.tvs">1:0:19:283E:F002:F101:FFFF0000:0:0:0:</channel>
   <channel id="ARTE.tvs">1:0:19:283E:3FB:1:C00000:0:0:0:</channel>
   <channel id="ARTE.tvs">1:0:19:2081:432:1:C00000:0:0:0:</channel>
-  <channel id="2NEO.tvs">1:0:19:2B7A:F004:F101:FFFF0000:0:0:0:</channel>
-  <channel id="2NEO.tvs">1:0:19:2B7A:3F3:1:C00000:0:0:0:</channel>
   <channel id="TELE5.tvs">1:0:1:401:C004:F101:FFFF0000:0:0:0:</channel>
   <channel id="TELE5.tvs">1:0:1:33:21:85:C00000:0:0:0:</channel>
   <channel id="RTL-N.tvs">1:0:1:2F1D:441:1:C00000:0:0:0:</channel>
